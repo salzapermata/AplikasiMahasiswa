@@ -1,0 +1,9 @@
+service\MahasiswaService.class
+view\MahasiswaView.class
+controller\MahasiswaController.class
+model\ModelMahasiswa.class
+config\HibernateUtil.class
+app\Main.class
+dao\MahasiswaDAO.class
+aspect\LoggingAspect.class
+com\mycompany\aplikasi_mahasiswa\Aplikasi_Mahasiswa.class
